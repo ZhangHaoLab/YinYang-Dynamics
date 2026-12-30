@@ -1,0 +1,26 @@
+import pandas as pd,numpy as np, matplotlib.pyplot as plt
+p=pd.read_csv('audit.csv')
+f,ax=plt.subplots(1,2,figsize=(8.4,3.15),layout='constrained')
+c=['#14395d','#ae3a2a','#0b7a72']
+for j,r in p.iterrows():ax[0].plot([0,1,2],[5/14,r.phase_root,r.eta128],lw=.85,color='#839bb0',alpha=.6)
+ax[0].plot([0,1,2],[5/14,p.phase_root.mean(),p.eta128.mean()],'o-',lw=2.2,color=c[1]);ax[0].set_xticks([0,1,2],['Ideal','Phase','Amplitude']);ax[0].set_ylabel('Crossing weight');ax[0].set_title('a   Paired readouts',loc='left',fontsize=11)
+r=pd.read_csv('residual.csv').groupby(['cut','d']).mean()
+a=r.xs(8,level='d')-r.xs(4,level='d')
+for i,k in enumerate(['low','high']):ax[1].bar(range(3),-1000*a[k],bottom=0 if i==0 else -1000*a.low,color=c[2*i],label=['Below cutoff','At or above'][i])
+ax[1].set_ylim(0,3.65);ax[1].set_ylabel('Four minus eight (× 10⁻³)');ax[1].set_xticks(range(3),['0.90','0.95','0.98']);ax[1].legend(fontsize=8,ncol=2,loc='upper center');ax[1].set_xlabel('Local template score cutoff');ax[1].set_title('b   Gap at the ideal crossing',loc='left',fontsize=11)
+for t in ax:t.spines[['right','top']].set_visible(False)
+f.savefig('readout.png',dpi=240)
+s=pd.read_csv('scales.csv')
+fig,axs=plt.subplots(1,2,figsize=(8.4,3.1),layout='constrained')
+h=pd.read_csv('kernel.csv')
+for n,d in enumerate([4,8]):
+ v=s[(s.neighbors==d)&(s.step==1000)].iloc[:,3:].values
+ axs[0].semilogy(range(9),v.mean(0),'.-',color=c[n],label=str(d)+' neighbors')
+ axs[0].fill_between(range(9),v.min(0),v.max(0),color=c[n],alpha=.2)
+ k=h[h.d==d].groupby('kernel',sort=False).eta.mean()
+ axs[1].bar(np.arange(5)+.17*(2*n-1),k,width=.34,color=c[n])
+axs[0].set_xticks(range(9),[1,2,3,4,5,8,16,32,64]);axs[0].set_xlabel('Square side (categorical)');axs[0].set_ylabel('Mean imbalance');axs[0].legend(fontsize=8)
+axs[1].set_xticks(range(5),['Box','Cross','Taper','2 × 3','3 × 2']);axs[1].set_ylabel('Mean imbalance');axs[1].set_xlabel('Observation kernel')
+for t,label in zip(axs,['a   Scale profile','b   Changing spatial weights']):t.spines[['right','top']].set_visible(False);t.set_title(label,loc='left',fontsize=11)
+fig.savefig('profiles.png',dpi=240)
+print(a[['low','high']].to_string())

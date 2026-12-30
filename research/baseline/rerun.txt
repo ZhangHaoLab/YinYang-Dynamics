@@ -1,0 +1,55 @@
+RUN: Check
+          pair  square  larger  remaining
+degree                                   
+4       94.363   4.706   0.920      0.011
+8       36.466  59.482   4.037      0.016
+seed
+310109      0.353779
+20261225    0.353633
+Name: interpolated, dtype: float64
+All checks passed.
+RUN: Paired
+box 1/9 1/3
+cross 3/5 1/5
+taper 0 0
+wide 0 1/3
+tall 0 0
+Pairing gap, percentage points (four minus eight)
+count    24.000000
+mean     57.897181
+std       1.500213
+min      54.171795
+25%      57.122091
+50%      58.075560
+75%      58.937192
+max      60.643142
+Large-scale examples verified.
+RUN: EulerChecks
+Ordered pairs: 576 Weighted sums: 1728 Sum-phase checks: 13824
+RUN: nested
+Full reconstructions: 1080
+Two-reference choices: 625 Identifying |U|: 20 Collision witnesses: 605
+RUN: References
+198 exact three-reading inversions verified
+625 exact pairs of indistinguishable states verified
+2 1/2 ['12/37', '12/37', '4/5']
+5 2 ['12/37', '3/5', '4/5']
+RUN: bridge
+exact merges: 14400
+sum amplitudes then square 4/5 square then sum 2/3
+RUN: analytic
+198 fixed-probe examples passed
+Corner amplitude multiplier 1 weighted sign means: -1/7 -1/7
+Corner amplitude multiplier 2 weighted sign means: -1/15 -1/5
+RUN: independent
+20261225 4 [9.46015043e-01 4.52348387e-02 8.65186490e-03 9.82535149e-05]
+20261225 8 [3.61645870e-01 5.97912404e-01 4.02888937e-02 1.52832246e-04]
+310109 4 [9.41247780e-01 4.88815818e-02 9.73939080e-03 1.31247107e-04]
+310109 8 [3.67673328e-01 5.91720386e-01 4.04458109e-02 1.60474528e-04]
+Largest fraction error: 1.4011014570769476e-13
+Largest crossing error: 2.296659196154849e-09
+          trial    bisect   box_gap  cross_gap  ideal_gap     lower     upper  interpolated         delta
+seed                                                                                                     
+310109      5.5  0.353779  0.124524  -0.212184  -0.002350  0.353742  0.353842      0.353779 -3.731030e-10
+20261225    5.5  0.353633  0.124024  -0.213176  -0.002455  0.353567  0.353667      0.353633 -3.305099e-10
+Signs confirmed: 24

@@ -1,0 +1,38 @@
+number,reference,link
+1,"H. Sayama. Introduction to the Modeling and Analysis of Complex Systems. Open SUNY Textbooks, Geneseo, NY (2015). ISBN 978-1-942341-08-6.",https://milneopentextbooks.org/introduction-to-the-modeling-and-analysis-of-complex-systems/
+2,"E. Estrada. What is a complex system, after all? Found. Sci. 29, 1143–1170 (2024). doi:10.1007/s10699-023-09917-w.",https://doi.org/10.1007/s10699-023-09917-w
+3,"X. Jiang. Chinese dialectical thinking—the Yin Yang model. Philos. Compass 8, 438–446 (2013). doi:10.1111/phc3.12035.",https://doi.org/10.1111/phc3.12035
+4,"R. R. Wang. Understanding of Yin Yang. Relig. Compass 7, 214–224 (2013). doi:10.1111/rec3.12047.",https://doi.org/10.1111/rec3.12047
+5,"W.-R. Zhang, J.-H. Zhang, Y. Shi and S. S. Chen. Bipolar linear algebra and YinYang-N-element cellular networks for equilibrium-based biosystem simulation and regulation. J. Biol. Syst. 17, 547–576 (2009). doi:10.1142/S0218339009002958.",https://doi.org/10.1142/S0218339009002958
+6,"C.-D. Yang. Mathematical modeling of Chinese medicine by complex-valued five-agent network. Discov. Appl. Sci. 7, 156 (2025). doi:10.1007/s42452-025-06602-4.",https://doi.org/10.1007/s42452-025-06602-4
+7,"J. M. Lilly and S. C. Olhede. Bivariate instantaneous frequency and bandwidth. IEEE Trans. Signal Process. 58, 591–603 (2010). doi:10.1109/TSP.2009.2031729.",https://doi.org/10.1109/TSP.2009.2031729
+8,"J. A. Acebrón et al. The Kuramoto model: A simple paradigm for synchronization phenomena. Rev. Mod. Phys. 77, 137–185 (2005). doi:10.1103/RevModPhys.77.137.",https://doi.org/10.1103/RevModPhys.77.137
+9,"S. H. Strogatz. From Kuramoto to Crawford: exploring the onset of synchronization in populations of coupled oscillators. Physica D 143, 1–20 (2000). doi:10.1016/S0167-2789(00)00094-4.",https://doi.org/10.1016/S0167-2789(00)00094-4
+10,"A. Arenas et al. Synchronization in complex networks. Phys. Rep. 469, 93–153 (2008). doi:10.1016/j.physrep.2008.09.002.",https://doi.org/10.1016/j.physrep.2008.09.002
+11,"H. Hong, H. Park and M. Y. Choi. Collective synchronization in spatially extended systems of coupled oscillators with random frequencies. Phys. Rev. E 72, 036217 (2005). doi:10.1103/PhysRevE.72.036217.",https://doi.org/10.1103/PhysRevE.72.036217
+12,"M. Giver, Z. Jabeen and B. Chakraborty. Phase and frequency entrainment in locally coupled phase oscillators with repulsive interactions. Phys. Rev. E 83, 046206 (2011). doi:10.1103/PhysRevE.83.046206.",https://doi.org/10.1103/PhysRevE.83.046206
+13,"S. Ameli et al. Synchronization of the time-delayed Kuramoto model in a regular network. Eur. Phys. J. Plus 140, 813 (2025). doi:10.1140/epjp/s13360-025-06457-z.",https://doi.org/10.1140/epjp/s13360-025-06457-z
+14,"Z. Levnajić. Emergent multistability and frustration in phase-repulsive networks of oscillators. Phys. Rev. E 84, 016231 (2011). doi:10.1103/PhysRevE.84.016231.",https://doi.org/10.1103/PhysRevE.84.016231
+15,"T. E. Lee, H. Tam, G. Refael, J. L. Rogers and M. C. Cross. Vortices and the entrainment transition in the two-dimensional Kuramoto model. Phys. Rev. E 82, 036202 (2010). doi:10.1103/PhysRevE.82.036202.",https://doi.org/10.1103/PhysRevE.82.036202
+16,"S. Lee, Y. S. Cho and H. Hong. Twisted states in low-dimensional hypercubic lattices. Phys. Rev. E 98, 062221 (2018). doi:10.1103/PhysRevE.98.062221.",https://doi.org/10.1103/PhysRevE.98.062221
+17,"P. S. Skardal, E. Ott and J. G. Restrepo. Cluster synchrony in systems of coupled phase oscillators with higher-order coupling. Phys. Rev. E 84, 036208 (2011). doi:10.1103/PhysRevE.84.036208.",https://doi.org/10.1103/PhysRevE.84.036208
+18,"S.-H. Yook and Y. Kim. Two order parameters for the Kuramoto model on complex networks. Phys. Rev. E 97, 042317 (2018). doi:10.1103/PhysRevE.97.042317.",https://doi.org/10.1103/PhysRevE.97.042317
+19,"D. M. Abrams and S. H. Strogatz. Chimera states for coupled oscillators. Phys. Rev. Lett. 93, 174102 (2004). doi:10.1103/PhysRevLett.93.174102.",https://doi.org/10.1103/PhysRevLett.93.174102
+20,"M. J. Panaggio and D. M. Abrams. Chimera states: coexistence of coherence and incoherence in networks of coupled oscillators. Nonlinearity 28, R67–R87 (2015). doi:10.1088/0951-7715/28/3/R67.",https://doi.org/10.1088/0951-7715/28/3/R67
+21,"I. Omelchenko et al. Transition from spatial coherence to incoherence in coupled chaotic systems. Phys. Rev. E 85, 026212 (2012). doi:10.1103/PhysRevE.85.026212.",https://doi.org/10.1103/PhysRevE.85.026212
+22,"F. P. Kemeth et al. A classification scheme for chimera states. Chaos 26, 094815 (2016). doi:10.1063/1.4959804.",https://doi.org/10.1063/1.4959804
+23,"S. Torquato and F. H. Stillinger. Local density fluctuations, hyperuniformity, and order metrics. Phys. Rev. E 68, 041113 (2003). doi:10.1103/PhysRevE.68.041113.",https://doi.org/10.1103/PhysRevE.68.041113
+24,"J. Kim and S. Torquato. Effect of window shape on the detection of hyperuniformity via the local number variance. J. Stat. Mech. 2017, 013402 (2017). doi:10.1088/1742-5468/aa4f9d.",https://doi.org/10.1088/1742-5468/aa4f9d
+25,"S. Torquato et al. Local order metrics for two-phase media across length scales. J. Phys. A 55, 274003 (2022). doi:10.1088/1751-8121/ac72d7.",https://doi.org/10.1088/1751-8121/ac72d7
+26,"C. E. Maher and S. Torquato. Local order metrics for many-particle systems across length scales. Phys. Rev. Research 6, 033262 (2024). doi:10.1103/PhysRevResearch.6.033262.",https://doi.org/10.1103/PhysRevResearch.6.033262
+27,"E. Ott et al. Sign-singular measures: Fast magnetic dynamos, and high-Reynolds-number fluid turbulence. Phys. Rev. Lett. 69, 2654–2657 (1992). doi:10.1103/PhysRevLett.69.2654.",https://doi.org/10.1103/PhysRevLett.69.2654
+28,"A. Pietarila and J. Pietarila Graham. Instrumental and observational artifacts in quiet Sun magnetic flux cancellation functions. Sol. Phys. 282, 389–404 (2013). doi:10.1007/s11207-012-0140-4.",https://doi.org/10.1007/s11207-012-0140-4
+29,P. K. Agarwal et al. Mergeable summaries. Proc. 31st ACM Symposium on Principles of Database Systems (2012). doi:10.1145/2213556.2213562.,https://doi.org/10.1145/2213556.2213562
+30,"R. Balan, P. G. Casazza and D. Edidin. On signal reconstruction without phase. Appl. Comput. Harmon. Anal. 20, 345–356 (2006). doi:10.1016/j.acha.2005.07.001.",https://doi.org/10.1016/j.acha.2005.07.001
+31,"E. Peli. Contrast in complex images. J. Opt. Soc. Am. A 7, 2032–2040 (1990). doi:10.1364/JOSAA.7.002032.",https://doi.org/10.1364/JOSAA.7.002032
+32,"B. Gao, Q. Sun, Y. Wang and Z. Xu. Phase retrieval from the magnitudes of affine linear measurements. Adv. Appl. Math. 93, 121–141 (2018). doi:10.1016/j.aam.2017.09.004.",https://doi.org/10.1016/j.aam.2017.09.004
+33,"B. Alexeev, A. S. Bandeira, M. Fickus and D. G. Mixon. Phase retrieval with polarization. SIAM J. Imaging Sci. 7, 35–66 (2014). doi:10.1137/12089939X.",https://doi.org/10.1137/12089939X
+34,"R. Balan and D. Zou. On Lipschitz analysis and Lipschitz synthesis for the phase retrieval problem. Linear Algebra Appl. 496, 152–181 (2016). doi:10.1016/j.laa.2015.12.029.",https://doi.org/10.1016/j.laa.2015.12.029
+35,"J. Gómez-Gardeñes, Y. Moreno and A. Arenas. Paths to synchronization on complex networks. Phys. Rev. Lett. 98, 034101 (2007). doi:10.1103/PhysRevLett.98.034101.",https://doi.org/10.1103/PhysRevLett.98.034101
+36,"G. Kai and L. Yuan. Chimera states in an adaptive higher-order network of Kuramoto oscillators. Chaos Solitons Fractals 201, 117302 (2025). doi:10.1016/j.chaos.2025.117302.",https://doi.org/10.1016/j.chaos.2025.117302
+37,"P. Geurts, D. Ernst and L. Wehenkel. Extremely randomized trees. Mach. Learn. 63, 3–42 (2006). doi:10.1007/s10994-006-6226-1.",https://doi.org/10.1007/s10994-006-6226-1

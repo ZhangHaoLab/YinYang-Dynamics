@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this software and identify the exact revision used."
+title: "Multiscale cancellation and state recovery in Yin–Yang oscillators"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Hao
+    affiliation: "School of Bioengineering, Northwest Minzu University, China"
+version: "12.0.0-rc.1"
+keywords:
+  - coupled oscillators
+  - multiscale cancellation
+  - state recovery
