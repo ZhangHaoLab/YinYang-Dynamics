@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this software and identify the exact revision used."
 title: "Multiscale cancellation and state recovery in Yin–Yang oscillators"
 type: software
+license: Apache-2.0
 authors:
   - family-names: Zhang
     given-names: Hao

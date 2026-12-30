@@ -21,3 +21,11 @@ py -3.12 -m venv .venv
 - 从 [图 9 数据](research/new/edges_summary.csv) 读取 pair 列，乘 100 得到百分数。固定相位与局部对比度，改变振幅尺度后，八邻域首次配对抵消比例从 36.47% 降至 24.30%。
 - [方向判别表](research/new/sign.csv) 中 wrong_per_input 以全部输入为分母，wrong_per_decision 以实际作出判断的样本为分母。接近平衡时尤其需要同时关注覆盖率。
 - 把 figures 换成 `extended --workers 4` 可额外重算新实验。历史异频模拟需另按 [基线说明](research/baseline/README.txt) 在 Linux 下编译运行。请在副本中操作，保留 research 原始文件。
+
+## 许可与引用
+
+- 原创 Python、C++ 源码、测试、构建及自动化脚本和工作流配置采用 [Apache License 2.0](LICENSE)。项目署名见 [NOTICE](NOTICE)。
+- 两个研究子目录中的原创模拟输出与数值结果表采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。具体范围及例外见[数据与图表许可](DATA_LICENSE.md)。
+- 上述授权不涵盖已生成的图表、论文及说明文档。第三方材料沿用原许可。
+
+学术使用时建议按 [CITATION.cff](CITATION.cff) 引用软件，并注明使用的版本或提交编号。

@@ -45,4 +45,9 @@ For historical cohorts A–C, follow the [Linux C++/OpenMP instructions](researc
 
 ## Citation and reuse
 
-This is the V12 manuscript companion, software candidate 12.0.0-rc.1. Record the commit or archived release with your results. See [CITATION.cff](CITATION.cff) and [rights notice](LICENSE). No public DOI has been assigned here.
+Please cite the software using [CITATION.cff](CITATION.cff) and identify the
+commit or release used. The V12 manuscript companion is version 12.0.0-rc.1.
+
+- **Software**. Original Python and C++ source files, tests, build and automation scripts, and workflow configuration are licensed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for attribution.
+- **Data**. Original simulation outputs and numerical result tables in the two research subdirectories are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [scope and exceptions](DATA_LICENSE.md).
+- **Figures and other materials**. Rendered figures, manuscripts and documentation are outside these grants. Third-party materials retain their original terms.
