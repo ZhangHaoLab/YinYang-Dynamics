@@ -56,4 +56,4 @@ The grid tables use P4 and P8 as percentages, and delta, sd, lo and hi as percen
 
 In noise.csv, signerr and infeasible are fractions of the stated group among valid inversions. In range.csv, invalid is a count out of 20,000. The last column reports the inadmissible fraction conditional on a positive denominator. In sign.csv, wrong_per_input and wrong_per_decision use different denominators. The near and away groups use the true ratio for retrospective evaluation only.
 
-References.csv maps the main text and supporting information to 37 bibliographic entries. The manuscript describes the role of AI assistance in preparing and checking code, calculations and text.
+References.csv maps the main text and supporting information to 37 bibliographic entries.
