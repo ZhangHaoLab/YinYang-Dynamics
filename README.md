@@ -1,7 +1,10 @@
 # YinYang-Dynamics
 
+**[Preprint · Zenodo · 10.5281/zenodo.25857313](https://doi.org/10.5281/zenodo.25857313)**  
+Hao Zhang, Lili Wang, Yujun Qi & Yulan Feng (2027) · *Multiscale cancellation and state recovery in Yin-Yang oscillators*
+
 **Multiscale cancellation and state recovery in Yin–Yang oscillators**  
-Hao Zhang · School of Bioengineering, Northwest Minzu University
+Software by Hao Zhang · Northwest Minzu University
 
 [中文说明](README.zh-CN.md) · [Experiment index](research/README.md) · [Validation](VALIDATION.md) · [Citation](CITATION.cff)
 
@@ -46,7 +49,7 @@ For historical cohorts A–C, follow the [Linux C++/OpenMP instructions](researc
 ## Citation and reuse
 
 Please cite the software using [CITATION.cff](CITATION.cff) and identify the
-commit or release used. The V12 manuscript companion is version 12.0.0-rc.1.
+commit or release used. Software v1.0.0 accompanies manuscript V13. Cite the paper separately using its DOI.
 
 - **Software**. Original Python and C++ source files, tests, build and automation scripts, and workflow configuration are licensed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for attribution.
 - **Data**. Original simulation outputs and numerical result tables in the two research subdirectories are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [scope and exceptions](DATA_LICENSE.md).

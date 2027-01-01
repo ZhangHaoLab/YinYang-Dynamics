@@ -1,4 +1,4 @@
-"""Run V12 in an isolated copy, leaving the archive unchanged."""
+"""Run the research workflow in an isolated copy, leaving the archive unchanged."""
 import argparse
 import os
 from pathlib import Path

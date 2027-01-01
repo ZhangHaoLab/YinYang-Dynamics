@@ -12,7 +12,7 @@ When sharing covered material, credit the creator, identify the source,
 link the license, retain applicable notices and indicate changes.
 For example, replace the final sentence with the changes actually made.
 
-> Hao Zhang, YinYang-Dynamics, V12 numerical results, research/new/sign.csv,
+> Hao Zhang, YinYang-Dynamics, v1.0.0 numerical results, research/new/sign.csv,
 > https://github.com/ZhangHaoLab/YinYang-Dynamics, CC BY 4.0
 > (https://creativecommons.org/licenses/by/4.0/). Changes: selected rows.
 

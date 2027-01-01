@@ -1,5 +1,8 @@
 # 阴阳振子的多尺度抵消与状态恢复
 
+**[预印本 · Zenodo · 10.5281/zenodo.25857313](https://doi.org/10.5281/zenodo.25857313)**  
+Hao Zhang, Lili Wang, Yujun Qi & Yulan Feng (2027) · *Multiscale cancellation and state recovery in Yin-Yang oscillators*
+
 [English](README.md) · [实验与章节对照](research/README.md) · [验证记录](VALIDATION.md)
 
 四个椭圆运动相加可以得到圆，即使中间两组各自仍是椭圆。模型用两轴振幅之和 T 和带符号的差 U 记录每组状态。只保留局部对比度会失去尺度和优势轴方向，从而影响后续组合的预测。

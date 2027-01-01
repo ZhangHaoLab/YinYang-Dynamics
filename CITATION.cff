@@ -1,14 +1,27 @@
 cff-version: 1.2.0
 message: "Please cite this software and identify the exact revision used."
-title: "Multiscale cancellation and state recovery in Yin–Yang oscillators"
+title: "YinYang-Dynamics"
 type: software
 license: Apache-2.0
 authors:
   - family-names: Zhang
     given-names: Hao
     affiliation: "School of Bioengineering, Northwest Minzu University, China"
-version: "12.0.0-rc.1"
+version: "1.0.0"
 keywords:
   - coupled oscillators
   - multiscale cancellation
   - state recovery
+
+repository-code: "https://github.com/ZhangHaoLab/YinYang-Dynamics"
+references:
+  - type: generic
+    title: "Multiscale cancellation and state recovery in Yin-Yang oscillators"
+    authors:
+      - {family-names: Zhang, given-names: Hao}
+      - {family-names: Wang, given-names: Lili}
+      - {family-names: Qi, given-names: Yujun}
+      - {family-names: Feng, given-names: Yulan}
+    year: 2027
+    doi: "10.5281/zenodo.25857313"
+    notes: "Zenodo preprint, version 1.0"
